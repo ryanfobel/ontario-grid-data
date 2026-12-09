@@ -1,14 +1,14 @@
 {
-    "datetime": "2026-12-08T19:00:00-05:00",
+    "datetime": "2026-12-09T06:00:00-05:00",
     "zoneKey": "CA-ON",
     "production": {
         "biomass": 0.0,
-        "gas": 5760.0,
-        "hydro": 5401.0,
-        "nuclear": 7531.0,
-        "other": 359.0,
+        "gas": 5501.0,
+        "hydro": 4260.0,
+        "nuclear": 7525.0,
+        "other": 26.0,
         "solar": 0.0,
-        "wind": 2705.0
+        "wind": 728.0
     },
     "storage": {},
     "source": "ieso.ca"
