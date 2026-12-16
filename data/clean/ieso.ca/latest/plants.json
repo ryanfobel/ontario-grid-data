@@ -1,5 +1,5 @@
 {
-    "datetime": "2026-12-15T02:00:00-05:00",
+    "datetime": "2026-12-15T22:00:00-05:00",
     "plants": {
         "BRUCEA-G1": "nuclear",
         "BRUCEA-G2": "nuclear",
@@ -182,8 +182,10 @@
         "CALSTOCKGS": "biomass",
         "TBAYBOWATER CTS": "biomass",
         "ARLEN BESS": "other",
+        "ELORA BESS": "other",
         "GOREWAY BESS": "other",
         "HAGERSVILLE BESS": "other",
+        "HEDLEY BESS": "other",
         "NAPANEE BESS": "other",
         "ONEIDA ENERGY STORAGE": "other",
         "TILBURY BATTERY STORAGE": "other",
