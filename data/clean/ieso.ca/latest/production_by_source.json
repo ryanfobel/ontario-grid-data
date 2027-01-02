@@ -1,14 +1,14 @@
 {
-    "datetime": "2027-01-01T18:00:00-05:00",
+    "datetime": "2027-01-01T22:00:00-05:00",
     "zoneKey": "CA-ON",
     "production": {
         "biomass": 26.0,
-        "gas": 6047.0,
-        "hydro": 5584.0,
+        "gas": 5940.0,
+        "hydro": 4452.0,
         "nuclear": 7505.0,
-        "other": 483.0,
+        "other": 95.0,
         "solar": 0.0,
-        "wind": 779.0
+        "wind": 1121.0
     },
     "storage": {},
     "source": "ieso.ca"
